@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 937,
-    "timeDay": 1108,
-    "timeWeek": 648,
-    "timeMonth": 1059,
-    "timeYear": 937,
+    "time": 936,
+    "timeDay": 859,
+    "timeWeek": 653,
+    "timeMonth": 1053,
+    "timeYear": 936,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 218,
-    "timeDay": 242,
-    "timeWeek": 221,
-    "timeMonth": 221,
+    "timeDay": 254,
+    "timeWeek": 229,
+    "timeMonth": 216,
     "timeYear": 218,
     "dailyMinutesDown": {}
   },
@@ -41,18 +41,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/bvrinfra.in.ico",
     "slug": "projects-page",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 783,
-    "timeDay": 980,
-    "timeWeek": 691,
-    "timeMonth": 880,
-    "timeYear": 783,
+    "uptime": "99.74%",
+    "uptimeDay": "85.98%",
+    "uptimeWeek": "98.00%",
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.74%",
+    "time": 775,
+    "timeDay": 645,
+    "timeWeek": 630,
+    "timeMonth": 864,
+    "timeYear": 775,
     "dailyMinutesDown": {
-      "2026-11-30": 0
+      "2026-11-30": 202
     }
   }
 ]
