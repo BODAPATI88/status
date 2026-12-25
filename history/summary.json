@@ -13,7 +13,7 @@
     "time": 799,
     "timeDay": 236,
     "timeWeek": 251,
-    "timeMonth": 512,
+    "timeMonth": 523,
     "timeYear": 799,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 204,
     "timeDay": 157,
     "timeWeek": 148,
-    "timeMonth": 179,
+    "timeMonth": 182,
     "timeYear": 204,
     "dailyMinutesDown": {}
   },
@@ -40,24 +40,25 @@
     "url": "https://bvrinfra.in/projects/",
     "icon": "https://icons.duckduckgo.com/ip3/bvrinfra.in.ico",
     "slug": "projects-page",
-    "status": "up",
-    "uptime": "94.95%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "94.98%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "87.07%",
-    "uptimeYear": "94.95%",
-    "time": 693,
-    "timeDay": 99,
-    "timeWeek": 146,
-    "timeMonth": 527,
-    "timeYear": 693,
+    "uptimeYear": "94.98%",
+    "time": 695,
+    "timeDay": 489,
+    "timeWeek": 238,
+    "timeMonth": 548,
+    "timeYear": 695,
     "dailyMinutesDown": {
       "2026-12-01": 1140,
       "2026-11-30": 1304,
       "2026-12-02": 845,
       "2026-12-05": 485,
       "2026-12-04": 1440,
-      "2026-12-03": 450
+      "2026-12-03": 450,
+      "2026-12-25": 0
     }
   }
 ]
